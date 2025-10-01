@@ -1,0 +1,9 @@
+**/bin/
+**/obj/
+node_modules/
+dist/
+build/
+**/.env
+infra/.env
+.DS_Store
+Thumbs.db
